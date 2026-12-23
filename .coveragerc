@@ -1,0 +1,6 @@
+# The tests run the server as a subprocess, so subprocesses are measured too.
+[run]
+source = socketdock
+parallel = true
+patch = subprocess
+sigterm = true
