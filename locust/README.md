@@ -21,7 +21,7 @@ are unauthenticated, so do not expose them.
 Headless run (prints the statistics and exits):
 
 ```sh
-docker compose run --rm --service-ports locust-socketdock \
+docker compose run --rm --service-ports --use-aliases locust-socketdock \
   --headless -u 20 -r 5 -t 30s --host http://unused
 ```
 

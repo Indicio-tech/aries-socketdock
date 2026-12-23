@@ -23,6 +23,7 @@ pre-commit = "^3.2.2"
 [tool.poetry.group.test.dependencies]
 pytest = "^9.0.3"
 pytest-asyncio = "^1.0"
+coverage = "^7.10"
 
 [build-system]
 requires = ["poetry-core"]
